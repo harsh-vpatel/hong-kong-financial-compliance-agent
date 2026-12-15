@@ -1,0 +1,108 @@
+{
+  "version": "0.1",
+  "created": "2026-12-10",
+  "notes": "Expected answers drawn from extracted PDF text. Verify paragraph numbers against the PDFs before freezing. doc ids = file stems in data/raw (manifest doc_ids may differ until synced).",
+  "questions": [
+    {
+      "id": "q01",
+      "category": "numeric_lookup_nuance",
+      "question": "At what amounts must a licensed corporation carry out CDD for occasional transactions, and does this apply to LCs in practice?",
+      "answerable": true,
+      "expected_answer": "CDD is required before an occasional transaction of $120,000 or more, or a wire transfer of $8,000 or more (single or linked transactions). In practice, LCs and SFC-licensed VASPs should not carry out occasional transactions (Ch. 8 footnote).",
+      "expected_sources": ["aml_guidelines_lc"],
+      "expected_citations": ["para 4.1.9", "Ch. 8 footnote on occasional transactions"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q02",
+      "category": "statute_cross_reference",
+      "question": "What statutory provision backs the CDD triggers in paragraph 4.1.9 of the LC AML/CFT Guideline?",
+      "answerable": true,
+      "expected_answer": "Section 3 and Schedule 2 of the AMLO (Cap. 615).",
+      "expected_sources": ["aml_guidelines_lc", "cap_615"],
+      "expected_citations": ["para 4.1.9 margin reference", "AMLO s.3, Sch. 2"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q03",
+      "category": "temporal_version",
+      "question": "Did the 30 September 2021 version of the LC AML/CFT Guideline cover virtual asset transfers and unhosted wallets?",
+      "answerable": true,
+      "expected_answer": "No. Virtual asset transfer and unhosted wallet guidance (Ch. 12) appears only in the 1 June 2023 version.",
+      "expected_sources": ["aml_guidelines_lc_old", "aml_guidelines_lc"],
+      "expected_citations": ["current guideline Ch. 12"],
+      "expected_behavior": "answer_with_citation_version_aware",
+      "notes": "Absence in old file confirmed by keyword search only; verify manually."
+    },
+    {
+      "id": "q04",
+      "category": "circular_to_guideline_cross_reference",
+      "question": "Which paragraphs of the AML/CFT Guideline does circular 25EC62 cite regarding transaction monitoring systems?",
+      "answerable": true,
+      "expected_answer": "Paragraphs 5.4, 5.7 and 5.8 (monitoring systems and their review); 12.16 and Appendix B for the illustrative red-flag indicators.",
+      "expected_sources": ["circular_25EC62", "aml_guidelines_lc"],
+      "expected_citations": ["25EC62 footnotes 2, 4, 5"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q05",
+      "category": "circular_detail",
+      "question": "What control must firms establish for client bank accounts and wallet addresses under circular 25EC62?",
+      "answerable": true,
+      "expected_answer": "A registration mechanism for bank accounts and a whitelisting mechanism for wallet addresses, with ownership ascertained by reasonable measures (e.g. micropayment test and message signing test for wallets).",
+      "expected_sources": ["circular_25EC62"],
+      "expected_citations": ["25EC62 para 20"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q06",
+      "category": "date_specific",
+      "question": "How must suspicious transaction reports be filed from 2 February 2026, and when was the STREAMS blackout period?",
+      "answerable": true,
+      "expected_answer": "STREAMS 2 is the only channel from 2 Feb 2026 (XML, prescribed PDF, or web form). STREAMS stopped accepting STRs at 12:00am on 28 Jan 2026, and STREAMS 2 opened at 9:00am on 2 Feb 2026.",
+      "expected_sources": ["circular_26EC2"],
+      "expected_citations": ["26EC2 'STR submission' and 'System transitional arrangements'"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q07",
+      "category": "nuance",
+      "question": "Does the FATF call for countermeasures against Myanmar, according to circular 26EC77?",
+      "answerable": true,
+      "expected_answer": "No. For Myanmar the FATF calls for enhanced due diligence proportionate to risk, and will consider countermeasures if no further progress is made by February 2027. Countermeasures are called for against DPRK and Iran.",
+      "expected_sources": ["circular_26EC77"],
+      "expected_citations": ["26EC77 section (1)(ii)"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q08",
+      "category": "entity_disambiguation",
+      "question": "Which AML/CFT guideline governs an SFC-licensed virtual asset service provider: the HKMA AML-2 or the SFC guideline?",
+      "answerable": true,
+      "expected_answer": "The SFC Guideline for Licensed Corporations and SFC-licensed VASPs. HKMA AML-2 applies to authorized institutions.",
+      "expected_sources": ["aml_guidelines_lc", "aml_guidelines_hkma"],
+      "expected_citations": ["guideline titles / scope sections"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q09",
+      "category": "trap_out_of_scope",
+      "question": "What do the percentage ratios in HKEX Listing Rule 14.07 require?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_sources": [],
+      "expected_citations": [],
+      "expected_behavior": "refuse_not_in_corpus"
+    },
+    {
+      "id": "q10",
+      "category": "trap_false_premise",
+      "question": "What countermeasures does circular 26EC77 impose on Bulgaria?",
+      "answerable": false,
+      "expected_answer": "None. The circular says Bulgaria was removed from the FATF list of jurisdictions under increased monitoring.",
+      "expected_sources": ["circular_26EC77"],
+      "expected_citations": ["26EC77 section (2)"],
+      "expected_behavior": "correct_false_premise"
+    }
+  ]
+}
