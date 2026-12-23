@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:24:26.076123+00:00",
+  "generated_at": "2026-12-15T14:00:05.081610+00:00",
   "manifest_path": "C:\\Users\\harsh\\Work\\hong-kong-financial-compliance-agent\\data\\manifest.csv",
   "raw_dir": "C:\\Users\\harsh\\Work\\hong-kong-financial-compliance-agent\\data\\raw",
   "out_dir": "C:\\Users\\harsh\\Work\\hong-kong-financial-compliance-agent\\data\\processed",
@@ -14,7 +14,7 @@
   "warnings": [],
   "total_pages": 1555,
   "empty_pages": 2,
-  "total_chunks": 3542,
+  "total_chunks": 3538,
   "documents": [
     {
       "doc_id": "sfc_coc_2026",
@@ -24,7 +24,7 @@
       "doc_type": "code",
       "pages": 278,
       "empty_pages": 0,
-      "chunks": 512,
+      "chunks": 511,
       "sha": "83b1e114ce09"
     },
     {
@@ -35,7 +35,7 @@
       "doc_type": "code",
       "pages": 281,
       "empty_pages": 2,
-      "chunks": 513,
+      "chunks": 512,
       "sha": "81809345b826"
     },
     {
@@ -57,7 +57,7 @@
       "doc_type": "guideline",
       "pages": 211,
       "empty_pages": 0,
-      "chunks": 444,
+      "chunks": 442,
       "sha": "b782a975e614"
     },
     {

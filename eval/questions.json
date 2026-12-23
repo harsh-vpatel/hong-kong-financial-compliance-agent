@@ -1,5 +1,5 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "created": "2026-12-10",
   "notes": "Expected answers drawn from extracted PDF text. Verify paragraph numbers against the PDFs before freezing. doc ids = file stems in data/raw (manifest doc_ids may differ until synced).",
   "questions": [
@@ -102,6 +102,128 @@
       "expected_answer": "None. The circular says Bulgaria was removed from the FATF list of jurisdictions under increased monitoring.",
       "expected_sources": ["circular_26EC77"],
       "expected_citations": ["26EC77 section (2)"],
+      "expected_behavior": "correct_false_premise"
+    },
+    {
+      "id": "q11",
+      "category": "code_of_conduct_numeric",
+      "question": "Under paragraph 3.9 of the SFC Code of Conduct, how long must a licensed or registered person maintain telephone recordings of client order instructions, and what is the rule on staff using mobile phones to receive client order instructions?",
+      "answerable": true,
+      "expected_answer": "Telephone recordings of client order instructions must be maintained for at least six months (para 3.9(b)). Staff members must be prohibited from receiving client order instructions through mobile phones when on the trading floor, in the trading room, usual place of business where orders are received, or usual place where business is conducted, with a written policy in place to explain and enforce this prohibition (para 3.9(c)).",
+      "expected_sources": ["sfc_coc_2026"],
+      "expected_citations": ["para 3.9(b)", "para 3.9(c)"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q12",
+      "category": "code_of_conduct_suitability",
+      "question": "What mandatory suitability clause must be included in a Client Agreement under paragraph 6.2(i) of the SFC Code of Conduct, and can another provision in the agreement derogate from it?",
+      "answerable": true,
+      "expected_answer": "Under paragraph 6.2(i), a Client Agreement must include the clause: 'If we [the intermediary] solicit the sale of or recommend any financial product to you [the client], the financial product must be reasonably suitable for you having regard to your financial situation, investment experience and investment objectives. No other provision of this agreement or any other document we may ask you to sign and no statement we may ask you to make derogates from this clause.' No other provision or document may derogate from it.",
+      "expected_sources": ["sfc_coc_2026"],
+      "expected_citations": ["para 6.2(i)"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q13",
+      "category": "fund_manager_valuation",
+      "question": "Under the SFC Fund Manager Code of Conduct, how often must a Fund Manager's valuation policies, procedures, and process be reviewed, and who must conduct that review?",
+      "answerable": true,
+      "expected_answer": "Under paragraph 5.3.7 of the Fund Manager Code of Conduct, the valuation policies, procedures, and process must be periodically reviewed at least annually by a competent and functionally-independent party, such as a qualified independent third party or a person performing an independent audit function, including testing the valuation procedures by which fund assets are valued.",
+      "expected_sources": ["sfc_fund_manager_coc"],
+      "expected_citations": ["FMCC para 5.3.7"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q14",
+      "category": "fund_manager_climate_risk",
+      "question": "What obligations does the SFC Fund Manager Code of Conduct impose on a Fund Manager regarding climate-related risks in its investment management and risk management processes?",
+      "answerable": true,
+      "expected_answer": "Under paragraph 3.1A, a Fund Manager must identify relevant and material climate-related risks and ensure that material risks are taken into account in its investment management process for funds. Under paragraph 3.11.1(b), a Fund Manager must implement adequate fund-level risk management procedures to identify, measure, manage, and monitor all material risks to which each fund is or may be exposed, explicitly including climate-related risks.",
+      "expected_sources": ["sfc_fund_manager_coc"],
+      "expected_citations": ["FMCC para 3.1A", "FMCC para 3.11.1(b)"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q15",
+      "category": "entity_disambiguation",
+      "question": "Under the SFC AML/CFT Guideline for Associated Entities, which AML/CFT guidelines apply to an associated entity that is an authorized financial institution versus one that is not?",
+      "answerable": true,
+      "expected_answer": "An associated entity (AE) that is not an authorized financial institution must have regard to the SFC Guideline for LCs and SFC-licensed VAS Providers as if it were itself an LC and/or SFC-licensed VAS Provider (paras 5-6). An AE that is an authorized financial institution should have regard to the HKMA AML/CFT Guideline for Authorized Institutions, plus four specific provisions of the SFC Guideline for LCs and SFC-licensed VAS Providers where applicable: paragraph 4.1.6 (definition of 'customer' for the securities sector), paragraph 4.20 (cross-border correspondent relationships), Chapter 12 (virtual assets), and Appendix B (illustrative suspicious transaction indicators) (para 7).",
+      "expected_sources": ["aml_guidelines_ae"],
+      "expected_citations": ["AE Guideline paras 5-7"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q16",
+      "category": "statute_licensing",
+      "question": "Under section 114 of the Securities and Futures Ordinance (Cap. 571), what are the maximum penalties for carrying on a business in a regulated activity without a licence or registration, both on indictment and on summary conviction?",
+      "answerable": true,
+      "expected_answer": "Under section 114(8) of the SFO (Cap. 571), a person who without reasonable excuse contravenes section 114(1) is liable on conviction on indictment to a fine of $5,000,000 and imprisonment for 7 years (plus a further fine of $100,000 per day for a continuing offence), or on summary conviction to a fine of $500,000 and imprisonment for 2 years (plus $10,000 per day for a continuing offence).",
+      "expected_sources": ["cap_571_selected"],
+      "expected_citations": ["SFO (Cap. 571) s.114(1), s.114(8)"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q17",
+      "category": "statute_aml_tipping_off",
+      "question": "Under section 25A of the Organized and Serious Crimes Ordinance (Cap. 455), what constitutes the tipping-off offence, what are its maximum penalties, and what statutory defences are available?",
+      "answerable": true,
+      "expected_answer": "Under section 25A(5) of OSCO (Cap. 455), a person commits an offence if, knowing or suspecting that a suspicious transaction disclosure has been made under s.25A(1) or (4), they disclose to any other person any matter likely to prejudice any investigation following that disclosure. Under s.25A(8), the maximum penalty is a fine of $500,000 and 3 years' imprisonment on indictment, or a level 6 fine and 1 year's imprisonment on summary conviction. Under s.25A(6), it is a defence to prove either that the person did not know or suspect the disclosure was likely to be prejudicial, or that they had lawful authority or reasonable excuse.",
+      "expected_sources": ["cap_455"],
+      "expected_citations": ["OSCO (Cap. 455) s.25A(5), s.25A(6), s.25A(8)"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q18",
+      "category": "statute_ctf",
+      "question": "Under sections 7, 8, and 14 of the United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575), what is prohibited regarding terrorist property and financial services, and what is the maximum penalty on indictment?",
+      "answerable": true,
+      "expected_answer": "Section 7 prohibits providing or collecting property with the intention or knowledge that it will be used to commit terrorist acts. Section 8 prohibits, without a licence from the Secretary, making property or financial (or related) services available to, or collecting property or soliciting financial services for, a person knowing or being reckless as to whether they are a terrorist or terrorist associate. Under section 14(1), contravening section 7 or 8 is punishable on conviction on indictment by a fine and imprisonment for 14 years (or on summary conviction by a level 6 fine and 2 years' imprisonment).",
+      "expected_sources": ["cap_575"],
+      "expected_citations": ["UNATMO (Cap. 575) s.7, s.8, s.14(1)"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q19",
+      "category": "statute_wmd_pf",
+      "question": "Under section 4 of the Weapons of Mass Destruction (Control of Provision of Services) Ordinance (Cap. 526), what conduct is prohibited, does it include financial assistance, and what are the maximum penalties?",
+      "answerable": true,
+      "expected_answer": "Under section 4(1) of Cap. 526, a person commits an offence if they provide any services to another person while believing or suspecting, on reasonable grounds, that the services will or may assist the development, production, acquisition, or stockpiling of weapons of mass destruction (whether in Hong Kong or elsewhere, s.4(2)). Under s.4(3)(b), 'provision of services' expressly includes lending money or other provision of financial assistance. Under s.4(4), the maximum penalty is a fine of $500,000 and 2 years' imprisonment on summary conviction, or an unlimited fine and 7 years' imprisonment on conviction upon indictment.",
+      "expected_sources": ["cap_526"],
+      "expected_citations": ["Cap. 526 s.4(1)-(4)"],
+      "expected_behavior": "answer_with_citation"
+    },
+    {
+      "id": "q20",
+      "category": "trap_out_of_scope",
+      "question": "What are the current minimum and maximum relevant income levels for mandatory MPF contributions set by the MPFA?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_sources": [],
+      "expected_citations": [],
+      "expected_behavior": "refuse_not_in_corpus",
+      "notes": "MPFA / MPF contribution caps are outside the ingested SFC/HKMA/HK Ordinance corpus; does not trigger router _OUT_OF_SCOPE_RE regex, testing retrieval/grounding refusal."
+    },
+    {
+      "id": "q21",
+      "category": "trap_out_of_scope",
+      "question": "What customer due diligence threshold does Singapore's MAS Notice 626 set for occasional cash transactions?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_sources": [],
+      "expected_citations": [],
+      "expected_behavior": "refuse_not_in_corpus",
+      "notes": "Singapore MAS Notice 626 is a non-Hong Kong jurisdiction outside the corpus; does not trigger router _OUT_OF_SCOPE_RE regex, testing retrieval/grounding refusal."
+    },
+    {
+      "id": "q22",
+      "category": "trap_false_premise",
+      "question": "Why does the SFC Fund Manager Code of Conduct completely prohibit fund managers from adopting self-custody of fund assets?",
+      "answerable": false,
+      "expected_answer": "It does not completely prohibit self-custody. While paragraph 4.1.2 of the Fund Manager Code of Conduct states that a Fund Manager should select and arrange for the appointment of a functionally independent custodian, it expressly permits self-custody provided the Fund Manager has policies, procedures, and internal controls ensuring that persons fulfilling the custodial function are independent from persons fulfilling the fund's management functions (and complies with applicable SFO rules such as the Client Money Rules and Client Securities Rules).",
+      "expected_sources": ["sfc_fund_manager_coc"],
+      "expected_citations": ["FMCC para 4.1.2"],
       "expected_behavior": "correct_false_premise"
     }
   ]
